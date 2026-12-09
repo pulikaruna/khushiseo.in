@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://khushiseo.in/sitemap.xml
