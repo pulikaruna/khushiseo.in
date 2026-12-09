@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" role="img" aria-labelledby="t"><title id="t">Illustration of a responsive website design shown on a laptop and a phone</title>
+<path d="M50 120C90 30 280 10 380 60s100 190 30 250-260 60-330 0S20 190 50 120z" fill="#DDF3EA"/>
+<rect x="60" y="70" width="300" height="200" rx="16" fill="#3E1F47"/><rect x="72" y="82" width="276" height="176" rx="8" fill="#FFFAF6"/>
+<rect x="72" y="82" width="276" height="70" fill="#FCE4EC"/><rect x="90" y="100" width="110" height="12" rx="6" fill="#B83B6B"/><rect x="90" y="118" width="80" height="8" rx="4" fill="#C9A9D6"/><rect x="90" y="132" width="56" height="14" rx="7" fill="#EF6F7F"/>
+<circle cx="300" cy="117" r="24" fill="#F4B54A"/>
+<g fill="#EEE5FB"><rect x="90" y="166" width="72" height="72" rx="10"/><rect x="174" y="166" width="72" height="72" rx="10" fill="#FFE9DB"/><rect x="258" y="166" width="72" height="72" rx="10" fill="#DDF3EA"/></g>
+<path d="M40 270h340l-20 22H60z" fill="#5B2C66"/>
+<rect x="340" y="140" width="96" height="176" rx="16" fill="#B83B6B"/><rect x="348" y="154" width="80" height="148" rx="8" fill="#fff"/>
+<rect x="356" y="164" width="64" height="40" rx="6" fill="#FCE4EC"/><rect x="356" y="212" width="50" height="8" rx="4" fill="#C9A9D6"/><rect x="356" y="226" width="64" height="6" rx="3" fill="#EBDDE6"/><rect x="356" y="238" width="58" height="6" rx="3" fill="#EBDDE6"/><rect x="356" y="256" width="40" height="14" rx="7" fill="#EF6F7F"/>
+<path d="M420 70l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#EF6F7F"/>
+</svg>
